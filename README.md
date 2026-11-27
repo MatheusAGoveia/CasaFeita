@@ -2,6 +2,8 @@
 
 CasaFeita é um projeto gratuito e open source de **aplicativo instalado** para planejar uma casa a partir de uma planta editável, explorar os ambientes em 3D e testar móveis antes da obra. Fotos do terreno, plantas existentes, rabiscos e descrições poderão servir de referência para propostas, sempre com confirmação das medidas e preservação do contexto real.
 
+[Ver a planta e a vista 3D](docs/preview-editor.png) · [Executar no Windows](#executar-no-windows) · [Roadmap](docs/roadmap.md)
+
 ## Estado atual
 
 **Prévia 0.1 para Windows.** O aplicativo instalado já desenha paredes, cômodos e cotas em uma planta editável e mostra a estrutura em 3D em tempo real. A biblioteca local guarda até três projetos por perfil do Windows; é possível importar e exportar arquivos `.sh3d` para manter cópias fora dela. A interface CasaFeita usa uma seleção central em pílula e mantém as ferramentas de desenho discretas. O núcleo de edição deriva do SweetHomeJS; **Sweet Home 3D** orienta a profundidade funcional e **Floorplanner** orienta a clareza visual.
